@@ -33,6 +33,15 @@ nicht wesentlich verändern._
 === Visions-Statement
 
 ____
+*Für* Barbetreiber,
+*die* ihr Geschäft um einen Online-Versand von Cocktails erweitern möchten, ohne einen eigenen Online-Shop entwickeln zu müssen,
+*ist* Cocktail@Home
+*eine* Online-Plattform für Cocktailversand,
+*die* es ermöglicht, Bestellungen zu verwalten, Cocktails zu organisieren und die Kundenkommunikation zu erleichtern.
+*Im Gegensatz zu* einer eigenen Shop-Lösung
+*bietet unser Produkt* eine sofort einsetzbare Plattform, die den Barbetreibern erlaubt, die Zeit vor der Baröffnung produktiv für die Bearbeitung von Online-Bestellungen zu nutzen.
+-----
+
 Für [Zielgruppe],
 die [Problem oder Bedarf],
 ist [Produktname]
